@@ -214,11 +214,12 @@ params:
 #                - icon: /fav.png
 #                  url: "https://example.com"
             content: |
-              I am currently working as a software engineer at [Bitly](https://bitly.com/) in Austin, TX.
-              My focus is on designing new systems that will improve the performance of core Bitly product while also trying to think of new features and products to add to the Bitly platform
-
-              - Mentor junior engineers
-              - Lead design reviews and architecture discussions
+              - Leveraging AI agents while integrating a new domain registrar vendor to provide customers additional alternatives while purchasing custom domains for use with links and QR codes (QRC)
+              - Harnessing Claude code to migrate company front page and related marketing content handling over 7500 hits per minute to cloud hosted WordPress instance for content management and Cloud CDN and elastic load balancer for pages and assets, reducing site release time from ~ 30 min to under 2 min
+              - Updating Google Analytics ad bids to use dynamic long term pricing value of customers during subscription and upgrades, generating an additional 67% in revenue and paid subscription volume scaling +49%
+              - Implementing dynamic routing for short links and QRCs, allowing customers to route to different destinations based on device, platform, OS and geographical location
+              - Creating static QRC generation endpoint for customers to create up to 200,000 QRCs per hour while rate limiting usage to prevent abuse
+              - Participating in weekly mentoring sessions with engineers
       - company: "WP Engine"
         companyUrl: "https://wpengine.com"
         info:
