@@ -206,13 +206,13 @@ params:
             date: "November 2025 - Present"
             featuredItems:
               fontAwesomeIcons:
-                - icon: fa-brands fa-golang
-                  url: https://go.dev/
                 - icon: fa-brands fa-github
                   url: https://github.com/onginibitly
-#              customIcons:
-#                - icon: /fav.png
-#                  url: "https://example.com"
+                - icon: fa-brands fa-golang
+                  url: https://go.dev/
+              customIcons:
+                - icon: /images/icons/kubernetes-logo_with_borders.svg
+                  url: https://kubernetes.io/
             content: |
               - Leveraging AI agents while integrating a new domain registrar vendor to provide customers additional alternatives while purchasing custom domains for use with links and QR codes (QRC)
               - Harnessing Claude code to migrate company front page and related marketing content handling over 7500 hits per minute to cloud hosted WordPress instance for content management and Cloud CDN and elastic load balancer for pages and assets, reducing site release time from ~ 30 min to under 2 min
